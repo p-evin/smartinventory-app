@@ -1,0 +1,2 @@
+# smartinventory-app
+inventory
